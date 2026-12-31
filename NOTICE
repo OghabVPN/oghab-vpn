@@ -1,0 +1,16 @@
+Oghab VPN notices
+
+- Oghab VPN and the Psiphon client/tunnel-core code are licensed under
+  GPL-3.0. See LICENSE, psiphon-core/LICENSE and
+  app/src/main/assets/licenses/GPL-3.0.txt.
+- Oghab VPN is not developed, endorsed, sponsored or affiliated with
+  Psiphon Inc. It uses Psiphon's public server list only; no private
+  servers, identifiers, tactics or conduits are bundled.
+- Aether 2.5.0, a Cloudflare WARP client core, is bundled unmodified for
+  arm64-v8a and armeabi-v7a and is licensed under AGPL-3.0-only. See
+  aether/LICENSE and app/src/main/assets/licenses/AETHER-AGPL-3.0.txt.
+  Its corresponding source is in the aether directory.
+- IP geolocation data is by DB-IP (https://db-ip.com), licensed under
+  CC BY 4.0.
+- Other bundled components retain their own license and notice files in
+  this source tree.
