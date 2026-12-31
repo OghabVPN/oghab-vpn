@@ -4,6 +4,10 @@
 
 Free Android VPN based on the public Psiphon network. No account and no ads. Oghab VPN is not an official Psiphon Inc. product.
 
+## App preview
+
+<p align="center"><img src="oghab-screenshots.jpg" alt="Oghab VPN app preview" width="900"></p>
+
 ## Download
 
 [Download Oghab VPN 1.0](https://github.com/OghabVPN/oghab-vpn/releases/latest/download/oghab-vpn-1.0.apk)
@@ -46,6 +50,10 @@ GPL-3.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 # Oghab VPN
 
 فیلترشکن رایگان اندروید بر پایه شبکه عمومی Psiphon؛ بدون حساب کاربری و بدون تبلیغات. Oghab VPN محصول رسمی Psiphon Inc. نیست.
+
+## نمای داخلی برنامه
+
+<p align="center"><img src="oghab-screenshots.jpg" alt="Oghab VPN app preview" width="900"></p>
 
 ## دانلود
 
