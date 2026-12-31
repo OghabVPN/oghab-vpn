@@ -22,15 +22,14 @@ Universal APK for ARM64 and ARMv7 Android devices.
 
 Connection success and speed depend on the network and filtering and are not guaranteed on every network. Oghab VPN has no dedicated servers or conduits.
 
-## Google Play Protect warning
+⚠️ Installation Guide
 
-If Android shows a Play Protect warning during installation:
+If Google Play shows a warning or asks to scan the app during installation, don't worry. This happens because the app is installed from outside Google Play
 
-1. Tap **More details**.
-2. Tap **Install anyway**.
-3. Finish the installation.
-
-Only install Oghab VPN from this repository or the official Telegram channel.
+1. Tap “Scan app”
+2. Wait for the scan to finish
+3. When it says the app looks safe, continue installing
+4. If there is no install button, tap “More details” and then “Install anyway”
 
 ## Telegram
 
@@ -66,15 +65,14 @@ GPL-3.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
 موفقیت و سرعت اتصال به شبکه و شدت فیلترینگ بستگی دارد و روی همه شبکه‌ها تضمین نمی‌شود. Oghab VPN سرور یا Conduit اختصاصی ندارد.
 
-## هشدار Google Play Protect
+⚠️ راهنمای نصب برنامه 
 
-اگر هنگام نصب هشدار Play Protect آمد:
+اگه موقع نصب، گوگل‌پلی هشدار داد یا گفت برنامه رو اسکن کنه، نگران نباشین؛ چون برنامه از بیرون گوگل‌پلی نصب می‌شه این پیام میاد
 
-1. روی **More details** بزنید.
-2. روی **Install anyway** بزنید.
-3. نصب را تمام کنید.
-
-Oghab VPN را فقط از همین ریپو یا کانال رسمی تلگرام نصب کنید.
+۱. روی «اسکن برنامه» بزنین
+۲. صبر کنین اسکن تموم بشه
+۳. وقتی نوشت برنامه امن به نظر می‌رسه، نصب رو ادامه بدین
+۴. اگه دکمه نصب نبود، روی «جزئیات بیشتر» و بعد «نصب به هر حال» بزنین
 
 ## تلگرام
 
