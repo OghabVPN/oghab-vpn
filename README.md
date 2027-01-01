@@ -1,5 +1,13 @@
 <p align="center"><img src="oghab-banner.png" alt="Oghab VPN"></p>
 
+<div align="center">
+
+## ⬇️ [Download Oghab VPN 1.0](https://github.com/OghabVPN/oghab-vpn/releases/latest/download/oghab-vpn-1.0.apk)
+
+Universal APK for ARM64 and ARMv7 Android devices.
+
+</div>
+
 # Oghab VPN
 
 Free Android VPN based on the public Psiphon network. No account and no ads. Oghab VPN is not an official Psiphon Inc. product.
@@ -7,12 +15,6 @@ Free Android VPN based on the public Psiphon network. No account and no ads. Ogh
 ## App preview
 
 <p align="center"><img src="oghab-screenshots.jpg" alt="Oghab VPN app preview" width="900"></p>
-
-## Download
-
-[Download Oghab VPN 1.0](https://github.com/OghabVPN/oghab-vpn/releases/latest/download/oghab-vpn-1.0.apk)
-
-Universal APK for ARM64 and ARMv7 Android devices.
 
 ## Features
 
@@ -55,12 +57,6 @@ GPL-3.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
 <p align="center"><img src="oghab-screenshots.jpg" alt="Oghab VPN app preview" width="900"></p>
 
-## دانلود
-
-[دانلود Oghab VPN 1.0](https://github.com/OghabVPN/oghab-vpn/releases/latest/download/oghab-vpn-1.0.apk)
-
-نسخه Universal برای گوشی‌های اندرویدی ARM64 و ARMv7.
-
 ## امکانات
 
 - اتصال خودکار: ابتدا Psiphon مستقیم، سپس مسیر پشتیبان با خروجی نهایی Psiphon و در پایان Conduit عمومی
@@ -91,3 +87,4 @@ GPL-3.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 GPL-3.0؛ فایل‌های [LICENSE](LICENSE) و [NOTICE](NOTICE) را ببینید.
 
 </div>
+
